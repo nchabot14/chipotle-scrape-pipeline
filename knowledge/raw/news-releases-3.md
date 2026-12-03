@@ -1,8 +1,8 @@
 ---
 url: "https://ir.chipotle.com/Financial-Releases"
 title: "News Releases"
-description: "Releases Presentations. CHIPOTLE ANNOUNCES THIRD QUARTER. CHIPOTLE REACHES 1,500. RESULTS ON OCTOBER 28, CHIPOTLE RAISES FULL YEAR COMPARABLE SALES"
-scraped_at: "2026-12-02T11:27:45Z"
+description: "CHIPOTLE ANNOUNCES THIRD QUARTER 2026. CHIPOTLE REACHES 1,500. RESULTS ON OCTOBER 28, CHIPOTLE RAISES FULL YEAR COMPARABLE SALES"
+scraped_at: "2026-12-03T15:23:57Z"
 ---
 
 ### Your Privacy Preferences
