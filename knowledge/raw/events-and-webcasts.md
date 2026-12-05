@@ -2,7 +2,7 @@
 url: "https://ir.chipotle.com/events"
 title: "Events and Webcasts"
 description: "Browse the calendar to view Investor related events and announcements. Webcasts and presentations that have been archived are available by viewing historical ..."
-scraped_at: "2026-12-04T21:16:52Z"
+scraped_at: "2026-12-05T21:01:21Z"
 ---
 
 # Events
