@@ -2,16 +2,14 @@
 url: "https://www.nasdaq.com/market-activity/stocks/cmg/press-releases"
 title: "Chipotle Mexican Grill, Inc. Common Stock (CMG) Press Releases"
 description: "### Press Releases
-$37.34 $37.34
+$39.25 X 613
 
-$37.18 X 500
-
-Ask:$37.90 X 50
+Ask:$39.26 X 355
 
 27.31 - 41.42
 
-37.16 - 37.80"
-scraped_at: "2026-11-28T20:39:37Z"
+37.64 - 39.37"
+scraped_at: "2026-12-08T02:42:06Z"
 ---
 
 [Skip to main content](https://www.nasdaq.com/market-activity/stocks/cmg/press-releases#main-content)
@@ -54,43 +52,32 @@ Press Releases
 - Insider Activity
 - SEC Filings
 
-$37.32
-$37.32
+$39.255
+$39.255
 
--0.02
- -0.02
++0.605
++0.605
 
--0.05%
- -0.05%
++1.57%
++1.57%
 
-Nov 27, 2026 4:44 PM ET
+Dec 7, 2026 12:37 PM ET
 
 
 +
 
-$37.34
-$37.34
-
--0.06
- -0.06-0.16%
- -0.16%
-
-Closed at Nov 27, 2026 1:00 PM ET
-Closed at Nov 27, 2026 1:00 PM ET
-
 Alerts
 
-Market:
-Market: After-Hours
+U.S. Trading Session
 
 Chipotle Mexican Grill, Inc. Common Stock (CMG)
 
 Bid:
-$37.18 X 500
+$39.25 X 613
 
-Ask:$37.90 X 50
+Ask:$39.26 X 355
 
-Volume:6,753,083.426500
+Volume:5,333,459.737943
 
 52 Week Range:
 
@@ -100,7 +87,7 @@ Volume:6,753,083.426500
 High/Low:
 
 
-37.16 - 37.80
+37.64 - 39.37
 
 
 CMG Alerts×
@@ -257,9 +244,9 @@ _keyboard\_arrow\_up__keyboard\_arrow\_down_
 1/2
 
 - [CMG\\
-$37.32\\
+$39.255\\
 \\
-  -0.02-0.05%](https://www.nasdaq.com/market-activity/stocks/cmg)
++0.605+1.57%](https://www.nasdaq.com/market-activity/stocks/cmg)
 
 \+ Add instruments now or see the quotes that matter to you, anywhere on Nasdaq.com. Start browsing [Shares](https://www.nasdaq.com/european-market-activity/shares), [Indexes](https://www.nasdaq.com/european-market-activity/indexes), [ETP](https://www.nasdaq.com/european-market-activity/etp) and [more asset classes.](https://www.nasdaq.com/european-market-activity)
 
@@ -283,5 +270,22 @@ By clicking “Accept All Cookies”, you agree to the storing of cookies on you
 [Cookie Policy](https://www.nasdaq.com/cookie-statement)
 
 Cookies SettingsAccept All Cookies
+
+Search Nasdaq.com
+
+|  |
+| --- |
+|  |
+|  |
+|  |
+|  |
+|  |
+|  |
+|  |
+|  |
+|  |
+
+_info_Data is currently not available
+Data is currently not availableData is currently not available
 
 Pinterest,Googlebot,Bingbot,Yandex
