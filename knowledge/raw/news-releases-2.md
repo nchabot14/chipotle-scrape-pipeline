@@ -1,33 +1,41 @@
 ---
-url: "https://ir.chipotle.com/Financial-Releases?l=10&o=10"
+url: "https://ir.chipotle.com/Financial-Releases?l=10&o=130"
 title: "News Releases"
-description: "CHIPOTLE ANNOUNCES FOURTH QUARTER AND FULL YEAR 2025 RESULTS. LEADERSHIP TRANSITIONS Dec 12, 2025. RESULTS ON FEBRUARY 3, 2026"
-scraped_at: "2026-12-08T02:42:06Z"
+description: "News Releases Presentations SEC Filings Stock Information Investment. Announces First Quarter 2016 Results. Announces Fourth Quarter and Full Year 2015 Results;"
+scraped_at: "2026-12-11T06:17:07Z"
 ---
 
-November 2026
+### Your Privacy Preferences
+
+If you would like to submit a Data Subject Request, please click here: [Data Subject Request Form](https://www.chipotle.com/privacy-request)
+
+We use cookies to enhance your website and app experience, improve functionality and support our marketing efforts. You can manage your cookie preferences by clicking “Do Not Sell or Share My Personal Information / Opt Out.” If you wish to opt out of Chipotle’s sharing your personal information directly with third parties for the purpose of targeted advertising, please click on “Your Privacy Choices” link in the footer of our website and complete the US Consumer Data Request Form found under the Data Subject Rights tab. To learn more, please review our [Cookie Policy](https://www.chipotle.com/cookie-policy) and our visit our recently updated [Privacy Policy,](https://www.chipotle.com/privacy-policy) [including California Privacy Rights](https://www.chipotle.com/privacy-policy). By continuing to access or use our website, you agree to our [Terms of Use](https://www.chipotle.com/terms-of-use) including the arbitration and class action waiver.
+
+Do Not Sell or Share My Personal Information / Opt OutAccept AllPrivacy Preferences
+
+December 2026
 
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| 8 | 9 | 10 | 11 | 12 | 13 | 14 |
-| 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-| 22 | 23 | 24 | 25 | 26 | 27 | 28 |
 | 29 | 30 | 1 | 2 | 3 | 4 | 5 |
 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| 13 | 14 | 15 | 16 | 17 | 18 | 19 |
+| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
+| 27 | 28 | 29 | 30 | 31 | 1 | 2 |
+| 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 
 Cancel Go
 
-November 2026
+December 2026
 
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| 8 | 9 | 10 | 11 | 12 | 13 | 14 |
-| 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-| 22 | 23 | 24 | 25 | 26 | 27 | 28 |
 | 29 | 30 | 1 | 2 | 3 | 4 | 5 |
 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| 13 | 14 | 15 | 16 | 17 | 18 | 19 |
+| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
+| 27 | 28 | 29 | 30 | 31 | 1 | 2 |
+| 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 
 Cancel Go
 
@@ -35,7 +43,7 @@ Cancel Go
 
 YearAll Years20262025202420232022202120202019201820172016CategoryAll CategoriesFinancial ReleasesUncategorizedKeywordsGo
 
-[Advanced Search](https://ir.chipotle.com/Financial-Releases?l=10&o=10#)
+[Advanced Search](https://ir.chipotle.com/Financial-Releases?l=10&o=130#)
 
 Search
 
@@ -53,91 +61,56 @@ Asset Types
 
 PhotosAudioDocumentsEventsStandard
 
-[Basic Search](https://ir.chipotle.com/Financial-Releases?l=10&o=10#)
+[Basic Search](https://ir.chipotle.com/Financial-Releases?l=10&o=130#)
 
-- Feb 3, 2026
-
-
-
-[CHIPOTLE ANNOUNCES FOURTH QUARTER AND FULL YEAR 2025 RESULTS](https://ir.chipotle.com/2026-02-03-CHIPOTLE-ANNOUNCES-FOURTH-QUARTER-AND-FULL-YEAR-2025-RESULTS)
-
-- Jan 12, 2026
+- Jul 21, 2016
 
 
 
-[CHIPOTLE ANNOUNCES LEADERSHIP TRANSITIONS](https://ir.chipotle.com/2026-01-12-CHIPOTLE-ANNOUNCES-LEADERSHIP-TRANSITIONS)
+[Chipotle Mexican Grill, Inc. Announces Second Quarter 2016 Results](https://ir.chipotle.com/news-releases?item=122437)
 
-- [![](https://mma.prnewswire.com/media/2843961/Chipotle_4000th_Store_Celebration_4.jpg?p=thumbnail)](https://ir.chipotle.com/2025-12-12-BIG-MILESTONE-IN-THE-LITTLE-APPLE-CHIPOTLE-OPENS-ITS-4,000TH-RESTAURANT,-LOCATED-IN-MANHATTAN,-KANSAS)
-
-
-
-Dec 12, 2025
+- Jun 21, 2016
 
 
 
-[BIG MILESTONE IN THE "LITTLE APPLE:" CHIPOTLE OPENS ITS 4,000TH RESTAURANT, LOCATED IN MANHATTAN, KANSAS](https://ir.chipotle.com/2025-12-12-BIG-MILESTONE-IN-THE-LITTLE-APPLE-CHIPOTLE-OPENS-ITS-4,000TH-RESTAURANT,-LOCATED-IN-MANHATTAN,-KANSAS)
+[Chipotle Mexican Grill, Inc. to Announce Second Quarter 2016 Results on July 21, 2016](https://ir.chipotle.com/news-releases?item=122441)
+
+- Apr 26, 2016
 
 
 
-  - [PhotosPhotos2](https://ir.chipotle.com/2025-12-12-BIG-MILESTONE-IN-THE-LITTLE-APPLE-CHIPOTLE-OPENS-ITS-4,000TH-RESTAURANT,-LOCATED-IN-MANHATTAN,-KANSAS#assets_20295_122817-3)
+[Chipotle Mexican Grill, Inc. Announces First Quarter 2016 Results](https://ir.chipotle.com/news-releases?item=122443)
 
-- Dec 2, 2025
-
-
-
-[CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL YEAR 2025 RESULTS ON FEBRUARY 3, 2026](https://ir.chipotle.com/2025-12-02-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-FOURTH-QUARTER-AND-FULL-YEAR-2025-RESULTS-ON-FEBRUARY-3,-2026)
-
-- [![](https://mma.prnewswire.com/media/2831508/JOSH_WEINSTEIN.jpg?p=thumbnail)](https://ir.chipotle.com/2025-11-25-CHIPOTLE-NAMES-JOSH-WEINSTEIN-TO-ITS-BOARD-OF-DIRECTORS)
+- Mar 30, 2016
 
 
 
-Nov 25, 2025
+[Chipotle Mexican Grill, Inc. to Announce First Quarter 2016 Results on April 26, 2016](https://ir.chipotle.com/news-releases?item=122447)
+
+- Mar 30, 2016
 
 
 
-[CHIPOTLE NAMES JOSH WEINSTEIN TO ITS BOARD OF DIRECTORS](https://ir.chipotle.com/2025-11-25-CHIPOTLE-NAMES-JOSH-WEINSTEIN-TO-ITS-BOARD-OF-DIRECTORS)
+[CORRECTING and REPLACING Chipotle Mexican Grill, Inc. to Announce First Quarter 2016 Results on April 26, 2016](https://ir.chipotle.com/news-releases?item=122446)
+
+- Feb 2, 2016
 
 
 
-  - [PhotosPhotos1](https://ir.chipotle.com/2025-11-25-CHIPOTLE-NAMES-JOSH-WEINSTEIN-TO-ITS-BOARD-OF-DIRECTORS#assets_20295_122813-3)
+[Chipotle Mexican Grill, Inc. Announces Fourth Quarter and Full Year 2015 Results; CDC Investigation Over; Chipotle Welcomes Customers Back to Restaurants](https://ir.chipotle.com/news-releases?item=122452)
 
-- Oct 29, 2025
-
-
-
-[CHIPOTLE ANNOUNCES THIRD QUARTER 2025 RESULTS](https://ir.chipotle.com/2025-10-29-CHIPOTLE-ANNOUNCES-THIRD-QUARTER-2025-RESULTS)
-
-- Sep 2, 2025
+- Jan 12, 2016
 
 
 
-[CHIPOTLE MEXICAN GRILL TO ANNOUNCE THIRD QUARTER 2025 RESULTS ON OCTOBER 29, 2025](https://ir.chipotle.com/2025-09-02-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-THIRD-QUARTER-2025-RESULTS-ON-OCTOBER-29,-2025)
+[Chipotle Mexican Grill, Inc. to Present at ICR Conference 2016](https://ir.chipotle.com/news-releases?item=122454)
 
-- Jul 23, 2025
-
-
-
-[CHIPOTLE ANNOUNCES SECOND QUARTER 2025 RESULTS](https://ir.chipotle.com/2025-07-23-CHIPOTLE-ANNOUNCES-SECOND-QUARTER-2025-RESULTS)
-
-- Jun 3, 2025
+- Jan 6, 2016
 
 
 
-[CHIPOTLE MEXICAN GRILL TO ANNOUNCE SECOND QUARTER 2025 RESULTS ON JULY 23, 2025](https://ir.chipotle.com/2025-06-03-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-SECOND-QUARTER-2025-RESULTS-ON-JULY-23,-2025)
+[Chipotle Mexican Grill, Inc. to Announce Fourth Quarter and Full Year 2015 Results on February 2, 2016](https://ir.chipotle.com/news-releases?item=122455)
 
-- [![](https://mma.prnewswire.com/media/2668566/Alsea_Partnership_Announcement_CHIPOTLE.jpg?p=thumbnail)](https://ir.chipotle.com/2025-04-21-CHIPOTLE-SIGNS-DEVELOPMENT-AGREEMENT-WITH-ALSEA-TO-OPEN-RESTAURANTS-IN-MEXICO-FOR-THE-FIRST-TIME)
-
-
-
-Apr 21, 2025
-
-
-
-[CHIPOTLE SIGNS DEVELOPMENT AGREEMENT WITH ALSEA TO OPEN RESTAURANTS IN MEXICO FOR THE FIRST TIME](https://ir.chipotle.com/2025-04-21-CHIPOTLE-SIGNS-DEVELOPMENT-AGREEMENT-WITH-ALSEA-TO-OPEN-RESTAURANTS-IN-MEXICO-FOR-THE-FIRST-TIME)
-
-
-
-  - [PhotosPhotos1](https://ir.chipotle.com/2025-04-21-CHIPOTLE-SIGNS-DEVELOPMENT-AGREEMENT-WITH-ALSEA-TO-OPEN-RESTAURANTS-IN-MEXICO-FOR-THE-FIRST-TIME#assets_20295_122784-3)
 
 Show
 
@@ -145,11 +118,11 @@ Show
 
 per page
 
-- [print](https://ir.chipotle.com/Financial-Releases?l=10&o=10#print "print")
+- [print](https://ir.chipotle.com/Financial-Releases?l=10&o=130#print "print")
 - [Facebook Share](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fir.chipotle.com%2Findex.php%3Fs%3D20295 "Facebook Share")
 - [Linkedin Share](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fir.chipotle.com%2Findex.php%3Fs%3D20295 "Linkedin Share")
 - [Twitter Share](https://twitter.com/share?url=https%3A%2F%2Fir.chipotle.com%2Findex.php%3Fs%3D20295 "Twitter Share")
-- [email](https://ir.chipotle.com/Financial-Releases?l=10&o=10#email "email")
+- [email](https://ir.chipotle.com/Financial-Releases?l=10&o=130#email "email")
 - [rss](https://ir.chipotle.com/index.php?s=95&rsspage=20295 "rss")
 
 [Close modal](https://www.chipotle.com/whats-new#)

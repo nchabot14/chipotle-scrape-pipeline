@@ -1,15 +1,8 @@
 ---
 url: "https://www.nasdaq.com/market-activity/stocks/cmg/press-releases"
 title: "Chipotle Mexican Grill, Inc. Common Stock (CMG) Press Releases"
-description: "### Press Releases
-$39.25 X 613
-
-Ask:$39.26 X 355
-
-27.31 - 41.42
-
-37.64 - 39.37"
-scraped_at: "2026-12-08T02:42:06Z"
+description: "Get the latest insights on Chipotle Mexican Grill, Inc. Common Stock (CMG) with press releases and corporate news to help you in your trading and investing ..."
+scraped_at: "2026-12-11T06:17:07Z"
 ---
 
 [Skip to main content](https://www.nasdaq.com/market-activity/stocks/cmg/press-releases#main-content)
@@ -52,32 +45,42 @@ Press Releases
 - Insider Activity
 - SEC Filings
 
-$39.255
-$39.255
+$39.35
+$39.35
 
-+0.605
-+0.605
+-0.06
+ -0.06
 
-+1.57%
-+1.57%
+-0.15%
+ -0.15%
 
-Dec 7, 2026 12:37 PM ET
+Dec 10, 2026 7:56 PM ET
 
 
-+
+-
+
+$39.41
+$39.41
+
+-1.39
+ -1.39-3.41%
+ -3.41%
+
+Closed at Dec 10, 2026 4:00 PM ET
+Closed at Dec 10, 2026 4:00 PM ET
 
 Alerts
 
-U.S. Trading Session
+![Global Trading Session](https://www.nasdaq.com/themes/custom/nsdq_mercury/src/assets/icons/global-trading-session.svg)Global Trading Session
 
 Chipotle Mexican Grill, Inc. Common Stock (CMG)
 
 Bid:
-$39.25 X 613
+$39.15 X 30
 
-Ask:$39.26 X 355
+Ask:$39.39 X 10
 
-Volume:5,333,459.737943
+Volume:14,540,435.595873
 
 52 Week Range:
 
@@ -87,7 +90,7 @@ Volume:5,333,459.737943
 High/Low:
 
 
-37.64 - 39.37
+27.90 - 40.93
 
 
 CMG Alerts×
@@ -122,6 +125,14 @@ Chipotle Mexican Grill, Inc. Common Stock (CMG) Press Releases
 
 _info_Data is currently not available
 Data is currently not availableData is currently not available
+
+### CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL YEAR 2026 RESULTS ON FEBRUARY 2, 2027
+
+CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL YEAR 2026 RESULTS ON FEBRUARY 2, 2027
+
+3 hours ago
+3 hours ago•
+•
 
 ### CHIPOTLE BRINGS BACK "BACK HOME BOGO" FOR THE BIGGEST REUNION NIGHT OF THE YEAR
 
@@ -195,14 +206,6 @@ Oct 5, 2026
 Oct 5, 2026•
 •
 
-### CHIPOTLE SUMMONS THE RETURN OF MARGARITAS IN THE COUNTDOWN TO BOORITO
-
-CHIPOTLE SUMMONS THE RETURN OF MARGARITAS IN THE COUNTDOWN TO BOORITO
-
-Sep 28, 2026
-Sep 28, 2026•
-•
-
 Rows per page:
 
 10
@@ -213,7 +216,7 @@ Rows per page:
 100
 _arrow\_drop\_down_
 
-Showing 1-10 of 92
+Showing 1-10 of 93
 
 
 ### About Press Releases  About Press ReleasesAbout Press Releases
@@ -243,10 +246,10 @@ _keyboard\_arrow\_up__keyboard\_arrow\_down_
 
 1/2
 
-- [CMG\\
-$39.255\\
-\\
-+0.605+1.57%](https://www.nasdaq.com/market-activity/stocks/cmg)
+- [CMG\
+$39.35\
+\
+  -0.06-0.15%](https://www.nasdaq.com/market-activity/stocks/cmg)
 
 \+ Add instruments now or see the quotes that matter to you, anywhere on Nasdaq.com. Start browsing [Shares](https://www.nasdaq.com/european-market-activity/shares), [Indexes](https://www.nasdaq.com/european-market-activity/indexes), [ETP](https://www.nasdaq.com/european-market-activity/etp) and [more asset classes.](https://www.nasdaq.com/european-market-activity)
 
@@ -258,13 +261,6 @@ Your Watchlist is empty.
 Create your Watchlist to save your favorite quotes on Nasdaq.com. [Log in](https://www.nasdaq.com/user/login) or [create a free account](https://www.nasdaq.com/user/register) to get started.
 
 1/1
-
-_info_
-
-_close_Close Info Toast
-
-
-Watch Live Bell Ceremony
 
 By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.
 [Cookie Policy](https://www.nasdaq.com/cookie-statement)

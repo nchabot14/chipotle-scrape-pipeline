@@ -1,33 +1,45 @@
 ---
-url: "https://ir.chipotle.com/Financial-Releases?l=25&o=100"
+url: "https://ir.chipotle.com/news-releases?o=440"
 title: "News Releases"
-description: "SALES COMP ACCELERATED, DRIVING 8.3% REVENUE INCREASE AND RESTAURANT MARGIN EXPANSION TO 19.7% Per Share Increases 33% To $2.13 On Revenue Increase Of 7.4%"
-scraped_at: "2026-12-08T02:42:06Z"
+description: "News Releases. These are news releases that are related to our Investor efforts. Releases are listed in chronological order and are archived by year."
+scraped_at: "2026-12-11T06:17:07Z"
 ---
 
-November 2026
+### Your Privacy Preferences
+
+If you would like to submit a Data Subject Request, please click here: [Data Subject Request Form](https://www.chipotle.com/privacy-request)
+
+We use cookies to enhance your website and app experience, improve functionality and support our marketing efforts. You can manage your cookie preferences by clicking “Do Not Sell or Share My Personal Information / Opt Out.” If you wish to opt out of Chipotle’s sharing your personal information directly with third parties for the purpose of targeted advertising, please click on “Your Privacy Choices” link in the footer of our website and complete the US Consumer Data Request Form found under the Data Subject Rights tab. To learn more, please review our [Cookie Policy](https://www.chipotle.com/cookie-policy) and our visit our recently updated [Privacy Policy,](https://www.chipotle.com/privacy-policy) [including California Privacy Rights](https://www.chipotle.com/privacy-policy). By continuing to access or use our website, you agree to our [Terms of Use](https://www.chipotle.com/terms-of-use) including the arbitration and class action waiver.
+
+Do Not Sell or Share My Personal Information / Opt OutAccept AllPrivacy Preferences
+
+# News Releases
+
+These are news releases that are related to our Investor efforts.  Releases are listed in chronological order and are archived by year.  Sign-up to receive news as it is released using the email and RSS tools below.
+
+December 2026
 
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| 8 | 9 | 10 | 11 | 12 | 13 | 14 |
-| 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-| 22 | 23 | 24 | 25 | 26 | 27 | 28 |
 | 29 | 30 | 1 | 2 | 3 | 4 | 5 |
 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| 13 | 14 | 15 | 16 | 17 | 18 | 19 |
+| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
+| 27 | 28 | 29 | 30 | 31 | 1 | 2 |
+| 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 
 Cancel Go
 
-November 2026
+December 2026
 
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| 8 | 9 | 10 | 11 | 12 | 13 | 14 |
-| 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-| 22 | 23 | 24 | 25 | 26 | 27 | 28 |
 | 29 | 30 | 1 | 2 | 3 | 4 | 5 |
 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| 13 | 14 | 15 | 16 | 17 | 18 | 19 |
+| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
+| 27 | 28 | 29 | 30 | 31 | 1 | 2 |
+| 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 
 Cancel Go
 
@@ -35,7 +47,7 @@ Cancel Go
 
 YearAll Years20262025202420232022202120202019201820172016CategoryAll CategoriesFinancial ReleasesUncategorizedKeywordsGo
 
-[Advanced Search](https://ir.chipotle.com/Financial-Releases?l=25&o=100#)
+[Advanced Search](https://ir.chipotle.com/news-releases?o=440#)
 
 Search
 
@@ -53,157 +65,37 @@ Asset Types
 
 PhotosAudioDocumentsEventsStandard
 
-[Basic Search](https://ir.chipotle.com/Financial-Releases?l=25&o=100#)
+[Basic Search](https://ir.chipotle.com/news-releases?o=440#)
 
-- Oct 18, 2018
+- Mar 28, 2017
 
 
 
-[Chipotle Mexican Grill To Announce Third Quarter Results On October 25](https://ir.chipotle.com/2018-10-18-Chipotle-Mexican-Grill-To-Announce-Third-Quarter-Results-On-October-25)
+[Chipotle Becomes Only National Restaurant Brand to Use No Added Colors, Flavors or Preservatives in Its Food](https://ir.chipotle.com/news-releases?item=122411)
 
-- [![](https://mma.prnewswire.com/media/723463/Chipotle_Mexican_Grill_Inc_Brian_Niccol_CEO.jpg?p=thumbnail)](https://ir.chipotle.com/2018-07-26-Chipotle-Announces-Second-Quarter-2018-Results)
 
 
+Multi-Year Quest to Develop Better Tasting, Preservative-Free Tortilla Complete; Company’s Food Now Includes Only 51 Real, Delicious Ingredients
 
-Jul 26, 2018
+- Mar 22, 2017
 
 
 
-[Chipotle Announces Second Quarter 2018 Results](https://ir.chipotle.com/2018-07-26-Chipotle-Announces-Second-Quarter-2018-Results)
+[Chipotle Launches ‘RAD Lands’ Television Series for Families on iTunes](https://ir.chipotle.com/news-releases?item=122412)
 
 
 
-SALES COMP ACCELERATED, DRIVING 8.3% REVENUE INCREASE AND RESTAURANT MARGIN EXPANSION TO 19.7%
+Available exclusively on iTunes and in partnership with Discovery Education, the original series highlights ways for parents and kids to make good food choices
 
+- Feb 20, 2017
 
 
-  - [PhotosPhotos1](https://ir.chipotle.com/2018-07-26-Chipotle-Announces-Second-Quarter-2018-Results#assets_20295_122475-3)
 
-- Jun 13, 2018
+[Chipotle Significantly Reduces Digital Order Wait Times](https://ir.chipotle.com/news-releases?item=122413)
 
 
 
-[Chipotle Mexican Grill Will Announce Second Quarter Results On July 26](https://ir.chipotle.com/2018-06-13-Chipotle-Mexican-Grill-Will-Announce-Second-Quarter-Results-On-July-26)
-
-- May 15, 2018
-
-
-
-[Chipotle Mexican Grill, Inc. To Hold Special Investor Call On June 27](https://ir.chipotle.com/2018-05-15-Chipotle-Mexican-Grill-Inc-To-Hold-Special-Investor-Call-On-June-27)
-
-- Apr 25, 2018
-
-
-
-[Chipotle First Quarter Earnings Per Share Increases 33% To $2.13 On Revenue Increase Of 7.4%](https://ir.chipotle.com/2018-04-25-Chipotle-First-Quarter-Earnings-Per-Share-Increases-33-To-2-13-On-Revenue-Increase-Of-7-4)
-
-- Apr 20, 2018
-
-
-
-[Chipotle Names Marissa Andrada Chief Human Resources Officer](https://ir.chipotle.com/2018-04-20-Chipotle-Names-Marissa-Andrada-Chief-Human-Resources-Officer)
-
-- Mar 22, 2018
-
-
-
-[Chipotle Mexican Grill, Inc. To Announce First Quarter 2018 Results On April 25, 2018](https://ir.chipotle.com/news-releases?item=122459)
-
-- Mar 20, 2018
-
-
-
-[Chipotle Names Chris Brandt Chief Marketing Officer](https://ir.chipotle.com/news-releases?item=122457)
-
-- Mar 6, 2018
-
-
-
-[Chipotle Grants CEO Brian Niccol Inducement Awards Pursuant To NYSE Rule 303A.08](https://ir.chipotle.com/news-releases?item=122456)
-
-- Feb 13, 2018
-
-
-
-[Chipotle Names Brian Niccol Chief Executive Officer](https://ir.chipotle.com/news-releases?item=122376)
-
-- Feb 6, 2018
-
-
-
-[Chipotle Fourth Quarter Earnings Per Share Grows 182% to $1.55 on Revenue Increase of 7.3%](https://ir.chipotle.com/news-releases?item=122379)
-
-- Jan 9, 2018
-
-
-
-[Chipotle Mexican Grill, Inc. to Announce Fourth Quarter and Full Year 2017 Results on February 6, 2018](https://ir.chipotle.com/news-releases?item=122381)
-
-- Nov 29, 2017
-
-
-
-[Chipotle Begins Search for New CEO](https://ir.chipotle.com/news-releases?item=122384)
-
-
-
-Current Chairman, CEO and Founder Steve Ells to Become Executive Chairman with Primary Focus on Innovation Upon Completion of Search
-
-- Oct 24, 2017
-
-
-
-[Chipotle Third Quarter Diluted EPS Increased 155% on 8.8% Revenue Growth](https://ir.chipotle.com/news-releases?item=122387)
-
-- Sep 25, 2017
-
-
-
-[Chipotle Mexican Grill, Inc. to Announce Third Quarter Results on October 24, 2017](https://ir.chipotle.com/news-releases?item=122391)
-
-- Aug 14, 2017
-
-
-
-[Chipotle Names Laurie Schalow Chief Communications Officer](https://ir.chipotle.com/news-releases?item=122397)
-
-
-
-Schalow brings more than 20 years of integrated communications experience to Chipotle executive team
-
-- Jul 25, 2017
-
-
-
-[Chipotle Second Quarter Diluted EPS Increased 167% on Comparable Restaurant Sales Increase of 8.1% and Revenue Growth of 17.1%](https://ir.chipotle.com/news-releases?item=122398)
-
-- Jun 28, 2017
-
-
-
-[Chipotle Mexican Grill, Inc. to Announce Second Quarter Results on July 25, 2017](https://ir.chipotle.com/news-releases?item=122400)
-
-- May 11, 2017
-
-
-
-[Chipotle Names Scott Boatwright Chief Restaurant Officer](https://ir.chipotle.com/news-releases?item=122403)
-
-
-
-Boatwright brings nearly 20 years of restaurant operations experience to Chipotle executive team
-
-- Apr 25, 2017
-
-
-
-[Chipotle Mexican Grill, Inc. Announces First Quarter 2017 Results](https://ir.chipotle.com/news-releases?item=122407)
-
-- Apr 4, 2017
-
-
-
-[Chipotle Mexican Grill, Inc. to Announce First Quarter Results on April 25, 2017](https://ir.chipotle.com/news-releases?item=122409)
+“Smarter Pickup Times” Rolled Out Across the U.S.; Reduces Wait Times and Allows for Greater Digital Order Volume
 
 - Feb 2, 2017
 
@@ -211,40 +103,28 @@ Boatwright brings nearly 20 years of restaurant operations experience to Chipotl
 
 [Chipotle Mexican Grill, Inc. Announces Fourth Quarter and Full Year 2016 Results](https://ir.chipotle.com/news-releases?item=122415)
 
-- Jan 9, 2017
+- Jan 24, 2017
 
 
 
-[Chipotle Mexican Grill, Inc. to Present at ICR Conference 2017](https://ir.chipotle.com/news-releases?item=122419)
-
-- Dec 22, 2016
+[New Chipotle “’Cado Crusher” Game Rewards Players with Free Chips and Guacamole](https://ir.chipotle.com/news-releases?item=122416)
 
 
 
-[Chipotle Mexican Grill, Inc. to Announce Fourth Quarter and Full Year 2016 Results on February 2, 2017](https://ir.chipotle.com/news-releases?item=122421)
-
-- Dec 16, 2016
-
-
-
-[Chipotle Names Four New Directors as Part of Board Refresh Initiative](https://ir.chipotle.com/news-releases?item=122422)
-
-
-
-Paul Cappuccio, Robin Hickenlooper, Ali Namvar and Matthew Paull Join Chipotle Board of Directors
+Digital experience showcases ingredients while challenging players for a chance to win free chips and guac
 
 
 Show
 
-25Open
+5Open
 
 per page
 
-- [print](https://ir.chipotle.com/Financial-Releases?l=25&o=100#print "print")
+- [print](https://ir.chipotle.com/news-releases?o=440#print "print")
 - [Facebook Share](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fir.chipotle.com%2Findex.php%3Fs%3D20295 "Facebook Share")
 - [Linkedin Share](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fir.chipotle.com%2Findex.php%3Fs%3D20295 "Linkedin Share")
 - [Twitter Share](https://twitter.com/share?url=https%3A%2F%2Fir.chipotle.com%2Findex.php%3Fs%3D20295 "Twitter Share")
-- [email](https://ir.chipotle.com/Financial-Releases?l=25&o=100#email "email")
+- [email](https://ir.chipotle.com/news-releases?o=440#email "email")
 - [rss](https://ir.chipotle.com/index.php?s=95&rsspage=20295 "rss")
 
 [Close modal](https://www.chipotle.com/whats-new#)
@@ -280,4 +160,4 @@ OKAYPRIVACY POLICY
 
 Twitter Widget Iframe
 
-[5](https://ir.chipotle.com/Financial-Releases?l=5) [10](https://ir.chipotle.com/Financial-Releases?l=10) [25](https://ir.chipotle.com/Financial-Releases?l=25) [50](https://ir.chipotle.com/Financial-Releases?l=50) [100](https://ir.chipotle.com/Financial-Releases?l=100)
+[5](https://ir.chipotle.com/news-releases?l=5) [10](https://ir.chipotle.com/news-releases?l=10) [25](https://ir.chipotle.com/news-releases?l=25) [50](https://ir.chipotle.com/news-releases?l=50) [100](https://ir.chipotle.com/news-releases?l=100)
