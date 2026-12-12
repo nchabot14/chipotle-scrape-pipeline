@@ -2,7 +2,7 @@
 url: "https://newsroom.chipotle.com/press-releases"
 title: "chipotle news releases"
 description: "CHIPOTLE NEWS RELEASES. News releases are archived for three years and are presented in chronological order. Please use the search bar below to search News ..."
-scraped_at: "2026-12-10T03:49:17Z"
+scraped_at: "2026-12-12T06:15:16Z"
 ---
 
 ### Your Privacy Preferences
@@ -19,29 +19,29 @@ Do Not Sell or Share My Personal Information / Opt OutAccept AllPrivacy Preferen
 
 News releases are archived for three years and are presented in chronological order. Please use the search bar below to search News Releases.
 
-November 2026
+December 2026
 
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| 8 | 9 | 10 | 11 | 12 | 13 | 14 |
-| 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-| 22 | 23 | 24 | 25 | 26 | 27 | 28 |
 | 29 | 30 | 1 | 2 | 3 | 4 | 5 |
 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| 13 | 14 | 15 | 16 | 17 | 18 | 19 |
+| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
+| 27 | 28 | 29 | 30 | 31 | 1 | 2 |
+| 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 
 Cancel Go
 
-November 2026
+December 2026
 
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| 8 | 9 | 10 | 11 | 12 | 13 | 14 |
-| 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-| 22 | 23 | 24 | 25 | 26 | 27 | 28 |
 | 29 | 30 | 1 | 2 | 3 | 4 | 5 |
 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| 13 | 14 | 15 | 16 | 17 | 18 | 19 |
+| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
+| 27 | 28 | 29 | 30 | 31 | 1 | 2 |
+| 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 
 Cancel Go
 
@@ -64,6 +64,18 @@ Asset Types
 PhotosVideoAudioDocumentsEventsStandard
 
 [Basic Search](https://newsroom.chipotle.com/press-releases#)
+
+- Dec 10, 2026
+
+
+
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL YEAR 2026 RESULTS ON FEBRUARY 2, 2027Opens in new window](https://newsroom.chipotle.com/2026-12-10-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-FOURTH-QUARTER-AND-FULL-YEAR-2026-RESULTS-ON-FEBRUARY-2,-2027)
+
+
+
+
+
+Chipotle Mexican Grill (NYSE: CMG) will host a conference call on Tuesday, February 2, 2027, at 4:30 p.m. ET to discuss fourth quarter and full year 2026 financial results and provide a business...
 
 - [![](https://mmx.prnewswire.com/media/MS2040452/Back-Home-Bogo-PR.jpg?id=OA3093340&p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2026-11-20-CHIPOTLE-BRINGS-BACK-BACK-HOME-BOGO-FOR-THE-BIGGEST-REUNION-NIGHT-OF-THE-YEAR)
 
@@ -152,19 +164,6 @@ Florida State joins The Ohio State University, University of Florida and Univers
 
 
   - [Photos4Opens in new window](https://newsroom.chipotle.com/2026-11-04-CHIPOTLE-EXPANDS-ATHLETE-CARD-PROGRAM-TO-MORE-THAN-2,300-COLLEGE-ATHLETES#assets_20295_122898-117)
-
-- Oct 28, 2026
-
-
-
-[CHIPOTLE ANNOUNCES THIRD QUARTER 2026 RESULTSOpens in new window](https://newsroom.chipotle.com/2026-10-28-CHIPOTLE-ANNOUNCES-THIRD-QUARTER-2026-RESULTS)
-
-
-
-
-
-COMPARABLE RESTAURANT SALES INCREASE 2.1% AS CHIPOTLE DELIVERS A THIRD CONSECUTIVE QUARTER OF POSITIVE TRANSACTION GROWTH NEWPORT BEACH, Calif., Oct. 28, 2026 /PRNewswire/ -- Chipotle Mexican...
-
 
 Show
 
