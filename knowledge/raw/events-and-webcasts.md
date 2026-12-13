@@ -2,8 +2,16 @@
 url: "https://ir.chipotle.com/events"
 title: "Events and Webcasts"
 description: "Browse the calendar to view Investor related events and announcements. Webcasts and presentations that have been archived are available by viewing historical ..."
-scraped_at: "2026-12-12T06:15:16Z"
+scraped_at: "2026-12-13T04:58:02Z"
 ---
+
+### Your Privacy Preferences
+
+If you would like to submit a Data Subject Request, please click here: [Data Subject Request Form](https://www.chipotle.com/privacy-request)
+
+We use cookies to enhance your website and app experience, improve functionality and support our marketing efforts. You can manage your cookie preferences by clicking “Do Not Sell or Share My Personal Information / Opt Out.” If you wish to opt out of Chipotle’s sharing your personal information directly with third parties for the purpose of targeted advertising, please click on “Your Privacy Choices” link in the footer of our website and complete the US Consumer Data Request Form found under the Data Subject Rights tab. To learn more, please review our [Cookie Policy](https://www.chipotle.com/cookie-policy) and our visit our recently updated [Privacy Policy,](https://www.chipotle.com/privacy-policy) [including California Privacy Rights](https://www.chipotle.com/privacy-policy). By continuing to access or use our website, you agree to our [Terms of Use](https://www.chipotle.com/terms-of-use) including the arbitration and class action waiver.
+
+Do Not Sell or Share My Personal Information / Opt OutAccept AllPrivacy Preferences
 
 # Events
 
@@ -11,13 +19,35 @@ Browse the calendar to view Investor related events and announcements.  Webcast
 
 [Alerts![](https://ir.chipotle.com/images/webdriver/email_alerts.png)](https://ir.chipotle.com/alerts?type=4)
 
-2017201820192020202120222023202420252026JanuaryFebruaryMarchAprilMayJuneJulyAugustSeptemberOctoberNovemberDecemberGO
+20262027DecemberGO
 
 - Upcoming Events
 - Past Events
 
-October 2026
+February 2027
 
+
+Tuesday, February 2, 2027
+
+1:30pm - 2:30pm PST
+
+[Add to Calendar](https://ir.chipotle.com/events#)
+
+[Set Email Reminder](https://ir.chipotle.com/events#)
+
+[Listen to the webcast](https://app.webinar.net/eR6nYyeYKd9)
+
+[Chipotle Mexican Grill Fourth Quarter 2026 Results](https://ir.chipotle.com/events?item=64)
+
+[More](https://ir.chipotle.com/events?item=64)
+
+No events to display
+
+Loading Events...
+
+Load More Events
+
+Past Events
 
 Wednesday, October 28, 2026
 
@@ -27,11 +57,6 @@ Wednesday, October 28, 2026
 
 [Chipotle Mexican Grill Third Quarter 2026 Results](https://ir.chipotle.com/events?item=63)
 
-[More](https://ir.chipotle.com/events?item=63)
-
-July 2026
-
-
 Wednesday, July 29, 2026
 
 4:30pm - 5:30pm EDT
@@ -39,11 +64,6 @@ Wednesday, July 29, 2026
 [Listen to the webcast](https://app.webinar.net/1xylDGAwMKP)
 
 [Chipotle Mexican Grill Second Quarter 2026 Results](https://ir.chipotle.com/events?item=61)
-
-[More](https://ir.chipotle.com/events?item=61)
-
-May 2026
-
 
 Thursday, May 28, 2026
 
@@ -53,13 +73,6 @@ Thursday, May 28, 2026
 
 [Bernstein 42nd Annual Strategic Decisions Conference](https://ir.chipotle.com/events?item=62)
 
-Fireside Chat with Scott Boatwright, chief executive officer, and Adam Rymer, chief financial officer
-
-[More](https://ir.chipotle.com/events?item=62)
-
-April 2026
-
-
 Wednesday, April 29, 2026
 
 4:30pm - 5:30pm EDT
@@ -67,11 +80,6 @@ Wednesday, April 29, 2026
 [Listen to the webcast](https://app.webinar.net/Kv5605dNA3d)
 
 [Chipotle Mexican Grill First Quarter 2026 Results](https://ir.chipotle.com/events?item=60)
-
-[More](https://ir.chipotle.com/events?item=60)
-
-February 2026
-
 
 Tuesday, February 3, 2026
 
@@ -81,11 +89,6 @@ Tuesday, February 3, 2026
 
 [Chipotle Mexican Grill Fourth Quarter and Full Year 2025 Results](https://ir.chipotle.com/events?item=59)
 
-[More](https://ir.chipotle.com/events?item=59)
-
-October 2025
-
-
 Wednesday, October 29, 2025
 
 4:30pm - 5:30pm EDT
@@ -93,11 +96,6 @@ Wednesday, October 29, 2025
 [Listen to the webcast](https://app.webinar.net/RXG6gaZkEdP)
 
 [Chipotle Mexican Grill Third Quarter 2025 Results](https://ir.chipotle.com/events?item=58)
-
-[More](https://ir.chipotle.com/events?item=58)
-
-July 2025
-
 
 Wednesday, July 23, 2025
 
@@ -107,11 +105,6 @@ Wednesday, July 23, 2025
 
 [Chipotle Mexican Grill Second Quarter 2025 Results](https://ir.chipotle.com/events?item=57)
 
-[More](https://ir.chipotle.com/events?item=57)
-
-April 2025
-
-
 Wednesday, April 23, 2025
 
 4:30pm - 5:30pm EDT
@@ -119,11 +112,6 @@ Wednesday, April 23, 2025
 [Listen to the webcast](https://app.webinar.net/W7BwGWLVLPO)
 
 [Chipotle Mexican Grill First Quarter 2025 Results](https://ir.chipotle.com/events?item=56)
-
-[More](https://ir.chipotle.com/events?item=56)
-
-February 2025
-
 
 Tuesday, February 4, 2025
 
@@ -133,11 +121,6 @@ Tuesday, February 4, 2025
 
 [Chipotle Mexican Grill Fourth Quarter 2024 Results](https://ir.chipotle.com/events?item=55)
 
-[More](https://ir.chipotle.com/events?item=55)
-
-October 2024
-
-
 Tuesday, October 29, 2024
 
 4:30pm - 5:30pm EDT
@@ -145,14 +128,6 @@ Tuesday, October 29, 2024
 [Listen to the webcast](https://app.webinar.net/94vBGl0Gx1N)
 
 [Chipotle Mexican Grill Third Quarter 2024 Results](https://ir.chipotle.com/events?item=54)
-
-[More](https://ir.chipotle.com/events?item=54)
-
-No events to display
-
-Loading Events...
-
-Load More Events
 
 - [print](https://ir.chipotle.com/events#print "print")
 - [email](https://ir.chipotle.com/events#email "email")

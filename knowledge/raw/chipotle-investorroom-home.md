@@ -2,7 +2,7 @@
 url: "https://ir.chipotle.com/"
 title: "Chipotle InvestorRoom - Home"
 description: "COMPARABLE RESTAURANT SALES INCREASE 2.1% AS CHIPOTLE DELIVERS A THIRD CONSECUTIVE QUARTER OF POSITIVE TRANSACTION GROWTH NEWPORT BEACH, Calif., Oct. 28, 2026 / ..."
-scraped_at: "2026-12-12T06:15:16Z"
+scraped_at: "2026-12-13T04:58:02Z"
 ---
 
 INVESTOR ROOM
@@ -41,9 +41,9 @@ The milestone restaurant will open in Florida as Chipotle expects to grow its re
 
 NYSECMG
 
-$40.37
+$40.01
 
-$0.97
+$0.61
 
 Currency in USD.
 
