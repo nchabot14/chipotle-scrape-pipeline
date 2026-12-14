@@ -5,7 +5,7 @@ description: "# SEC Filings
 | Form | Description | Date | Format |
 |-|-|-|-|
 | SCHEDULE 13G/A | SCHEDULE 13G/A | Jul 27, 2026 | [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_html.png)Open SCHEDULE 13G/A in HTML.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320217290&type=HTML&symbol=CMG&cdn=8ccd5d841ac47b168e286e8dc61d7e93&companyName=Chipotle+Mexican+Grill+Inc.&formType=SCHEDULE+13G%2FA&dateFiled=2026-07-27) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_doc.png)Open SCHEDULE 13G/A in DOC file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320217290&type=DOC&symbol=CMG&cdn=8ccd5d841ac47b168e286e8dc61d7e93&companyName=Chipotle+Mexican+Grill+Inc.&formType=SCHEDULE+13G%2FA&dateFiled=2026-07-27) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_pdf.png)Open SCHEDULE 13G/A in PDF file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320217290&type=PDF&symbol=CMG&cdn=8ccd5d841ac47b168e286e8dc61d7e93&companyName=Chipotle+Mexican+Grill+Inc.&formType=SCHEDULE+13G%2FA&dateFiled=2026-07-27) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_xls.png)Open SCHEDULE 13G/A in XLS file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320217290&type=XLS&symbol=CMG&cdn=8ccd5d841ac47b168e286e8dc61d7e93&companyName=Chipotle+Mexican+Grill+Inc.&formType=SCHEDULE+13G%2FA&dateFiled=2026-07-27) |"
-scraped_at: "2026-12-13T04:58:02Z"
+scraped_at: "2026-12-14T04:02:59Z"
 ---
 
 ### Your Privacy Preferences
