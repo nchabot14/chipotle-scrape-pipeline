@@ -5,16 +5,8 @@ description: "# SEC Filings
 | Form | Description | Date | Format |
 |-|-|-|-|
 | SCHEDULE 13G/A | SCHEDULE 13G/A | Jul 27, 2026 | [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_html.png)Open SCHEDULE 13G/A in HTML.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320217290&type=HTML&symbol=CMG&cdn=8ccd5d841ac47b168e286e8dc61d7e93&companyName=Chipotle+Mexican+Grill+Inc.&formType=SCHEDULE+13G%2FA&dateFiled=2026-07-27) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_doc.png)Open SCHEDULE 13G/A in DOC file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320217290&type=DOC&symbol=CMG&cdn=8ccd5d841ac47b168e286e8dc61d7e93&companyName=Chipotle+Mexican+Grill+Inc.&formType=SCHEDULE+13G%2FA&dateFiled=2026-07-27) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_pdf.png)Open SCHEDULE 13G/A in PDF file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320217290&type=PDF&symbol=CMG&cdn=8ccd5d841ac47b168e286e8dc61d7e93&companyName=Chipotle+Mexican+Grill+Inc.&formType=SCHEDULE+13G%2FA&dateFiled=2026-07-27) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_xls.png)Open SCHEDULE 13G/A in XLS file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320217290&type=XLS&symbol=CMG&cdn=8ccd5d841ac47b168e286e8dc61d7e93&companyName=Chipotle+Mexican+Grill+Inc.&formType=SCHEDULE+13G%2FA&dateFiled=2026-07-27) |"
-scraped_at: "2026-12-14T04:02:59Z"
+scraped_at: "2026-12-15T10:25:38Z"
 ---
-
-### Your Privacy Preferences
-
-If you would like to submit a Data Subject Request, please click here: [Data Subject Request Form](https://www.chipotle.com/privacy-request)
-
-We use cookies to enhance your website and app experience, improve functionality and support our marketing efforts. You can manage your cookie preferences by clicking “Do Not Sell or Share My Personal Information / Opt Out.” If you wish to opt out of Chipotle’s sharing your personal information directly with third parties for the purpose of targeted advertising, please click on “Your Privacy Choices” link in the footer of our website and complete the US Consumer Data Request Form found under the Data Subject Rights tab. To learn more, please review our [Cookie Policy](https://www.chipotle.com/cookie-policy) and our visit our recently updated [Privacy Policy,](https://www.chipotle.com/privacy-policy) [including California Privacy Rights](https://www.chipotle.com/privacy-policy). By continuing to access or use our website, you agree to our [Terms of Use](https://www.chipotle.com/terms-of-use) including the arbitration and class action waiver.
-
-Do Not Sell or Share My Personal Information / Opt OutAccept AllPrivacy Preferences
 
 # SEC Filings
 
@@ -24,11 +16,11 @@ NYSECMG
 
 Year
 
-Trailing 12-MonthsOpen
+Trailing 12-Months
 
 View
 
-All FilingsOpen
+All Filings
 
 | Form | Description | Date | Format |
 | --- | --- | --- | --- |
@@ -57,42 +49,7 @@ All FilingsOpen
 | SCHEDULE 13G | SCHEDULE 13G | Jul 16, 2026 | [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_html.png)Open SCHEDULE 13G in HTML.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320198533&type=HTML&symbol=CMG&cdn=6ec72c59d39b9f5f38e01221b02c08c8&companyName=Chipotle+Mexican+Grill+Inc.&formType=SCHEDULE+13G&dateFiled=2026-07-16) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_doc.png)Open SCHEDULE 13G in DOC file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320198533&type=DOC&symbol=CMG&cdn=6ec72c59d39b9f5f38e01221b02c08c8&companyName=Chipotle+Mexican+Grill+Inc.&formType=SCHEDULE+13G&dateFiled=2026-07-16) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_pdf.png)Open SCHEDULE 13G in PDF file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320198533&type=PDF&symbol=CMG&cdn=6ec72c59d39b9f5f38e01221b02c08c8&companyName=Chipotle+Mexican+Grill+Inc.&formType=SCHEDULE+13G&dateFiled=2026-07-16) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_xls.png)Open SCHEDULE 13G in XLS file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320198533&type=XLS&symbol=CMG&cdn=6ec72c59d39b9f5f38e01221b02c08c8&companyName=Chipotle+Mexican+Grill+Inc.&formType=SCHEDULE+13G&dateFiled=2026-07-16) |
 | 8-K | Report of unscheduled material events or corporate event | Jul 8, 2026 | [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_html.png)Open Report of unscheduled material events or corporate event in HTML.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320184722&type=HTML&symbol=CMG&cdn=2169bfae14aa1fbd4792f13ed3cf6c13&companyName=Chipotle+Mexican+Grill+Inc.&formType=8-K&dateFiled=2026-07-08) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_doc.png)Open Report of unscheduled material events or corporate event in DOC file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320184722&type=DOC&symbol=CMG&cdn=2169bfae14aa1fbd4792f13ed3cf6c13&companyName=Chipotle+Mexican+Grill+Inc.&formType=8-K&dateFiled=2026-07-08) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_pdf.png)Open Report of unscheduled material events or corporate event in PDF file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320184722&type=PDF&symbol=CMG&cdn=2169bfae14aa1fbd4792f13ed3cf6c13&companyName=Chipotle+Mexican+Grill+Inc.&formType=8-K&dateFiled=2026-07-08) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_xls.png)Open Report of unscheduled material events or corporate event in XLS file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320184722&type=XLS&symbol=CMG&cdn=2169bfae14aa1fbd4792f13ed3cf6c13&companyName=Chipotle+Mexican+Grill+Inc.&formType=8-K&dateFiled=2026-07-08) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_xbrl.png)Open Report of unscheduled material events or corporate event in XBLR Viewer.](https://ir.chipotle.com/sec-filings#) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_xbrl_download.png)Open Report of unscheduled material events or corporate event in XBLR file.](https://ir.chipotle.com/sec-filings#) |
 | 8-K | Report of unscheduled material events or corporate event | Jun 17, 2026 | [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_html.png)Open Report of unscheduled material events or corporate event in HTML.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320136710&type=HTML&symbol=CMG&cdn=8644ca3a405cbfd59514666b382877c3&companyName=Chipotle+Mexican+Grill+Inc.&formType=8-K&dateFiled=2026-06-17) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_doc.png)Open Report of unscheduled material events or corporate event in DOC file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320136710&type=DOC&symbol=CMG&cdn=8644ca3a405cbfd59514666b382877c3&companyName=Chipotle+Mexican+Grill+Inc.&formType=8-K&dateFiled=2026-06-17) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_pdf.png)Open Report of unscheduled material events or corporate event in PDF file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320136710&type=PDF&symbol=CMG&cdn=8644ca3a405cbfd59514666b382877c3&companyName=Chipotle+Mexican+Grill+Inc.&formType=8-K&dateFiled=2026-06-17) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_xls.png)Open Report of unscheduled material events or corporate event in XLS file.](https://app.quotemedia.com/data/downloadFiling?webmasterId=101533&ref=320136710&type=XLS&symbol=CMG&cdn=8644ca3a405cbfd59514666b382877c3&companyName=Chipotle+Mexican+Grill+Inc.&formType=8-K&dateFiled=2026-06-17) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_xbrl.png)Open Report of unscheduled material events or corporate event in XBLR Viewer.](https://ir.chipotle.com/sec-filings#) [![](https://ir.chipotle.com/images/webdriver/fileicons/16/sec_xbrl_download.png)Open Report of unscheduled material events or corporate event in XBLR file.](https://ir.chipotle.com/sec-filings#) |
-| **1-25      [26-50](https://ir.chipotle.com/index.php?o=25&s=127) [51-68](https://ir.chipotle.com/index.php?o=50&s=127)** |
+| **1-25      [26-50](https://ir.chipotle.com/index.php?o=25&s=127) [51-65](https://ir.chipotle.com/index.php?o=50&s=127)** |
 
 - [print](https://ir.chipotle.com/sec-filings#print "print")
 - [email](https://ir.chipotle.com/sec-filings#email "email")
-
-[Close modal](https://www.chipotle.com/whats-new#)
-
-[Close modal](https://www.chipotle.com/whats-new#)
-
-## Thank You
-
-You've taken the first step in subscribing to the Chipotle email list. You should receive an email from us shortly asking you to verify your email address. Please click the link in that email to complete your subscription.
-
-[Close modal](https://www.chipotle.com/whats-new#)
-
-## Thank You
-
-**Thanks for subscribing to Chipotle mobile updates.**
-
-You will receive a text from us shortly asking you to confirm your mobile number. Please reply to this text to complete the process.
-
-[Close modal](https://www.chipotle.com/whats-new#)
-
-## Unsubscribed
-
-Sorry to see you go. Your request to unsubscribe from all Chipotle promotional emails has been submitted.
-
-If you change your mind and wish to re-subscribe to receive future updates and newsletters from Chipotle, simply enter your email address in the form below.
-
-Cookies are used to support and manage your interactions with our website and process your order. By using our site, you agree to our use of cookies. Learn more in our Privacy Policy.
-
-
-OKAYPRIVACY POLICY
-
-(opens in a new window)
-
-Twitter Widget Iframe
-
-[Trailing 12-Months](https://ir.chipotle.com/sec-filings?year=) [Calendar Year 2026](https://ir.chipotle.com/sec-filings?year=2026) [Calendar Year 2025](https://ir.chipotle.com/sec-filings?year=2025) [Calendar Year 2024](https://ir.chipotle.com/sec-filings?year=2024) [Calendar Year 2023](https://ir.chipotle.com/sec-filings?year=2023) [Calendar Year 2022](https://ir.chipotle.com/sec-filings?year=2022) [Calendar Year 2021](https://ir.chipotle.com/sec-filings?year=2021) [Calendar Year 2020](https://ir.chipotle.com/sec-filings?year=2020) [Calendar Year 2019](https://ir.chipotle.com/sec-filings?year=2019) [Calendar Year 2018](https://ir.chipotle.com/sec-filings?year=2018) [Calendar Year 2017](https://ir.chipotle.com/sec-filings?year=2017) [Calendar Year 2016](https://ir.chipotle.com/sec-filings?year=2016) [Calendar Year 2015](https://ir.chipotle.com/sec-filings?year=2015) [Calendar Year 2014](https://ir.chipotle.com/sec-filings?year=2014) [Calendar Year 2013](https://ir.chipotle.com/sec-filings?year=2013) [Calendar Year 2012](https://ir.chipotle.com/sec-filings?year=2012) [Calendar Year 2011](https://ir.chipotle.com/sec-filings?year=2011) [Calendar Year 2010](https://ir.chipotle.com/sec-filings?year=2010) [Calendar Year 2009](https://ir.chipotle.com/sec-filings?year=2009) [Calendar Year 2008](https://ir.chipotle.com/sec-filings?year=2008) [Calendar Year 2007](https://ir.chipotle.com/sec-filings?year=2007) [Calendar Year 2006](https://ir.chipotle.com/sec-filings?year=2006) [Calendar Year 2005](https://ir.chipotle.com/sec-filings?year=2005) [Calendar Year 2004](https://ir.chipotle.com/sec-filings?year=2004) [Calendar Year 2003](https://ir.chipotle.com/sec-filings?year=2003) [Calendar Year 2002](https://ir.chipotle.com/sec-filings?year=2002)[All Filings](https://ir.chipotle.com/sec-filings?cat=) [Annual Filings](https://ir.chipotle.com/sec-filings?cat=1) [Quarterly Filings](https://ir.chipotle.com/sec-filings?cat=2) [Current Filings](https://ir.chipotle.com/sec-filings?cat=3) [Registration Statements](https://ir.chipotle.com/sec-filings?cat=4) [Section 16](https://ir.chipotle.com/sec-filings?cat=5) [Mergers & Acquisitions](https://ir.chipotle.com/sec-filings?cat=6) [Proxy & Information Statements](https://ir.chipotle.com/sec-filings?cat=7) [Other](https://ir.chipotle.com/sec-filings?cat=8)

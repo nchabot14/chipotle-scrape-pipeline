@@ -2,7 +2,7 @@
 url: "https://ir.chipotle.com/"
 title: "Chipotle InvestorRoom - Home"
 description: "COMPARABLE RESTAURANT SALES INCREASE 2.1% AS CHIPOTLE DELIVERS A THIRD CONSECUTIVE QUARTER OF POSITIVE TRANSACTION GROWTH NEWPORT BEACH, Calif., Oct. 28, 2026 / ..."
-scraped_at: "2026-12-14T04:02:59Z"
+scraped_at: "2026-12-15T10:25:38Z"
 ---
 
 INVESTOR ROOM
@@ -14,6 +14,14 @@ INVESTOR ROOM
 RECENT NEWS
 
 [Alerts](https://ir.chipotle.com/alerts)
+
+[![](https://mmx.prnewswire.com/media/MS2052919/A022C002_2411204N-_Lissette_B-1-1.jpg?id=OA3128634&p=thumbnail)](https://ir.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI)
+
+Dec 14, 2026
+
+[CHIPOTLE INTRODUCES AI-POWERED PREP TECHNOLOGY AND NAMES FIRST VP OF AI](https://ir.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI)
+
+Cook to Needs, which uses demand forecasting based on artificial intelligence (AI) to provide ingredient-level preparation guidance, rolled out nationally this month Graham Ganssle joins Chipotle...
 
 Dec 10, 2026
 
@@ -27,23 +35,13 @@ Oct 28, 2026
 
 COMPARABLE RESTAURANT SALES INCREASE 2.1% AS CHIPOTLE DELIVERS A THIRD CONSECUTIVE QUARTER OF POSITIVE TRANSACTION GROWTH NEWPORT BEACH, Calif., Oct. 28, 2026 /PRNewswire/ -- Chipotle Mexican...
 
-[![](https://ir.chipotle.com/file.php/902/1PRAssetChipotle1500thOpening2026_1200SEO.jpg?thumbnail=144)](https://ir.chipotle.com/2026-09-29-CHIPOTLE-REACHES-1,500-CHIPOTLANES,-ADVANCING-NORTH-AMERICAN-GROWTH-STRATEGY)
-
-Sep 29, 2026
-
-- [Photos (4)](https://ir.chipotle.com/2026-09-29-CHIPOTLE-REACHES-1,500-CHIPOTLANES,-ADVANCING-NORTH-AMERICAN-GROWTH-STRATEGY#assets_20295_122859-3)
-
-[CHIPOTLE REACHES 1,500 CHIPOTLANES, ADVANCING NORTH AMERICAN GROWTH STRATEGY](https://ir.chipotle.com/2026-09-29-CHIPOTLE-REACHES-1,500-CHIPOTLANES,-ADVANCING-NORTH-AMERICAN-GROWTH-STRATEGY)
-
-The milestone restaurant will open in Florida as Chipotle expects to grow its restaurant footprint in the state by approximately 17% in 2026 and create approximately 1,500 restaurant jobs Chipotle...
-
 [Read More](https://ir.chipotle.com/Financial-Releases)
 
 NYSECMG
 
-$40.01
+$37.20
 
-$0.61
+-$2.82
 
 Currency in USD.
 
@@ -84,34 +82,3 @@ news directly to your inbox.
 [NEWSROOM](https://newsroom.chipotle.com/)
 
 Click here to visit the Chipotle newsroom
-
-[Close modal](https://www.chipotle.com/whats-new#)
-
-[Close modal](https://www.chipotle.com/whats-new#)
-
-## Thank You
-
-You've taken the first step in subscribing to the Chipotle email list. You should receive an email from us shortly asking you to verify your email address. Please click the link in that email to complete your subscription.
-
-[Close modal](https://www.chipotle.com/whats-new#)
-
-## Thank You
-
-**Thanks for subscribing to Chipotle mobile updates.**
-
-You will receive a text from us shortly asking you to confirm your mobile number. Please reply to this text to complete the process.
-
-[Close modal](https://www.chipotle.com/whats-new#)
-
-## Unsubscribed
-
-Sorry to see you go. Your request to unsubscribe from all Chipotle promotional emails has been submitted.
-
-If you change your mind and wish to re-subscribe to receive future updates and newsletters from Chipotle, simply enter your email address in the form below.
-
-Cookies are used to support and manage your interactions with our website and process your order. By using our site, you agree to our use of cookies. Learn more in our Privacy Policy.
-
-
-OKAYPRIVACY POLICY
-
-Twitter Widget Iframe
