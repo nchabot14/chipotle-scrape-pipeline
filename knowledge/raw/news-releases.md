@@ -2,7 +2,7 @@
 url: "https://ir.chipotle.com/news-releases"
 title: "News Releases"
 description: "News Releases. These are news releases that are related to our Investor efforts. Releases are listed in chronological order and are archived by year. Sign-up ..."
-scraped_at: "2026-12-15T10:25:38Z"
+scraped_at: "2026-12-16T06:12:16Z"
 ---
 
 # News Releases

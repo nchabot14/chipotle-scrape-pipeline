@@ -1,8 +1,8 @@
 ---
 url: "https://newsroom.chipotle.com/press-releases"
 title: "chipotle news releases"
-description: "News releases are archived for three years and are presented in chronological order. Please use the search bar below to search News Releases. RESULTS ON ..."
-scraped_at: "2026-12-15T10:25:38Z"
+description: "CHIPOTLE NEWS RELEASES. News releases are archived for three years and are presented in chronological order. Please use the search bar below to search News ..."
+scraped_at: "2026-12-16T06:12:16Z"
 ---
 
 # CHIPOTLE NEWS RELEASES
@@ -30,6 +30,28 @@ December 2026
 |  |  |  |  |  |  |  |
 
 [Alerts![](https://newsroom.chipotle.com/images/webdriver/email_alerts.png)Opens in new window](https://newsroom.chipotle.com/alerts?type=2)
+
+- [![](https://mmx.prnewswire.com/media/MS2052919/A022C002_2411204N-_Lissette_B-1-1.jpg?id=OA3128634&p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI)
+
+
+
+Dec 14, 2026
+
+
+
+[CHIPOTLE INTRODUCES AI-POWERED PREP TECHNOLOGY AND NAMES FIRST VP OF AIOpens in new window](https://newsroom.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI)
+
+
+
+
+
+Cook to Needs, which uses demand forecasting based on artificial intelligence (AI) to provide ingredient-level preparation guidance, rolled out nationally this month Graham Ganssle joins Chipotle...
+
+
+
+
+
+  - [Photos1Opens in new window](https://newsroom.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI#assets_20295_122904-117)
 
 - Dec 10, 2026
 
@@ -108,28 +130,6 @@ Chipotle's Friday the 13th promotion returns Friday, November 13 with a one-hour
 
 
   - [Photos1Opens in new window](https://newsroom.chipotle.com/2026-11-09-CHIPOTLE-BRINGS-BACK-RECORD-BREAKING-TATTED-LIKE-A-CHIPOTLE-BAG-BOGO-ON-FRIDAY,-NOVEMBER-13#assets_20295_122899-117)
-
-- [![](https://newsroom.chipotle.com/file.php/181412/10.6Updated-All31200.jpg?thumbnail=144)Opens in new window](https://newsroom.chipotle.com/2026-11-04-CHIPOTLE-EXPANDS-ATHLETE-CARD-PROGRAM-TO-MORE-THAN-2,300-COLLEGE-ATHLETES)
-
-
-
-Nov 4, 2026
-
-
-
-[CHIPOTLE EXPANDS ATHLETE CARD PROGRAM TO MORE THAN 2,300 COLLEGE ATHLETESOpens in new window](https://newsroom.chipotle.com/2026-11-04-CHIPOTLE-EXPANDS-ATHLETE-CARD-PROGRAM-TO-MORE-THAN-2,300-COLLEGE-ATHLETES)
-
-
-
-
-
-Florida State joins The Ohio State University, University of Florida and University of Georgia as the fourth athletic department in Chipotle's growing Athlete Card program
-
-
-
-
-
-  - [Photos4Opens in new window](https://newsroom.chipotle.com/2026-11-04-CHIPOTLE-EXPANDS-ATHLETE-CARD-PROGRAM-TO-MORE-THAN-2,300-COLLEGE-ATHLETES#assets_20295_122898-117)
 
 Show
 
