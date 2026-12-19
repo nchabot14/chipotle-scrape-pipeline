@@ -1,8 +1,8 @@
 ---
 url: "https://ir.chipotle.com/Financial-Releases?l=100"
 title: "News Releases"
-description: "CHIPOTLE ANNOUNCES THIRD QUARTER. RESULTS ON OCTOBER 28, CHIPOTLE RAISES FULL YEAR COMPARABLE SALES. Accelerate To 31.2%, Resulting In Record Operating ..."
-scraped_at: "2026-12-17T18:08:42Z"
+description: "Oct 28, 2026. CHIPOTLE ANNOUNCES THIRD QUARTER 2026 RESULTS · Sep 29, 2026. CHIPOTLE REACHES 1,500 CHIPOTLANES, ADVANCING NORTH AMERICAN GROWTH STRATEGY · Sep 14, ..."
+scraped_at: "2026-12-19T17:24:14Z"
 ---
 
 December 2026
