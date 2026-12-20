@@ -2,7 +2,7 @@
 url: "https://ir.chipotle.com/Financial-Releases"
 title: "News Releases"
 description: "Dec 14, 2026. CHIPOTLE INTRODUCES AI-POWERED PREP TECHNOLOGY AND NAMES FIRST VP OF AI · Dec 10, 2026. CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL ..."
-scraped_at: "2026-12-19T17:24:14Z"
+scraped_at: "2026-12-20T17:33:30Z"
 ---
 
 December 2026
