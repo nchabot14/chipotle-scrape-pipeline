@@ -2,7 +2,7 @@
 url: "https://newsroom.chipotle.com/press-releases"
 title: "chipotle news releases"
 description: "CHIPOTLE NEWS RELEASES. News releases are archived for three years and are presented in chronological order. Please use the search bar below to search News ..."
-scraped_at: "2026-12-21T21:22:46Z"
+scraped_at: "2026-12-22T19:45:21Z"
 ---
 
 # CHIPOTLE NEWS RELEASES
