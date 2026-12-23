@@ -1,28 +1,9 @@
 ---
 url: "https://www.nasdaq.com/market-activity/stocks/cmg/press-releases"
 title: "Chipotle Mexican Grill, Inc. Common Stock (CMG) Press Releases"
-description: "Get the latest insights on Chipotle Mexican Grill, Inc. Common Stock (CMG) with press releases and corporate news to help you in your trading and investing ..."
-scraped_at: "2026-12-11T06:17:07Z"
+description: "CHIPOTLE INTRODUCES AI-POWERED PREP TECHNOLOGY AND NAMES FIRST V · CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL YEAR · CHIPOTLE BRINGS BACK \"BACK ..."
+scraped_at: "2026-12-23T19:23:56Z"
 ---
-
-[Skip to main content](https://www.nasdaq.com/market-activity/stocks/cmg/press-releases#main-content)
-
-_chevron\_right_
-
-### Market Activity
-
-_chevron\_right_
-
-### Stock
-
-_chevron\_right_
-
-### CMG
-
-Press Releases
-
-
-### Press Releases
 
 - Summary
 
@@ -45,42 +26,32 @@ Press Releases
 - Insider Activity
 - SEC Filings
 
-$39.35
-$39.35
+$36.815
+$36.815
 
--0.06
- -0.06
++0.005
++0.005
 
--0.15%
- -0.15%
++0.01%
++0.01%
 
-Dec 10, 2026 7:56 PM ET
+Dec 23, 2026 10:24 AM ET
 
 
--
-
-$39.41
-$39.41
-
--1.39
- -1.39-3.41%
- -3.41%
-
-Closed at Dec 10, 2026 4:00 PM ET
-Closed at Dec 10, 2026 4:00 PM ET
++
 
 Alerts
 
-![Global Trading Session](https://www.nasdaq.com/themes/custom/nsdq_mercury/src/assets/icons/global-trading-session.svg)Global Trading Session
+U.S. Trading Session
 
 Chipotle Mexican Grill, Inc. Common Stock (CMG)
 
 Bid:
-$39.15 X 30
+$36.81 X 452
 
-Ask:$39.39 X 10
+Ask:$36.82 X 135
 
-Volume:14,540,435.595873
+Volume:1,047,055.683248
 
 52 Week Range:
 
@@ -90,7 +61,7 @@ Volume:14,540,435.595873
 High/Low:
 
 
-27.90 - 40.93
+36.71 - 37.04
 
 
 CMG Alerts×
@@ -100,38 +71,30 @@ No updates available
 Press Releases:
 Press Releases:
 
-[Edit my quotes](https://www.nasdaq.com/my-quotes)_edit_
+[Edit my quotes](https://www.nasdaq.com/my-quotes)
 Edit my quotes
 Edit my quotes
 
-Watchlist_add_WatchlistWatchlist
+WatchlistWatchlist
 
 # Chipotle Mexican Grill, Inc. Common Stock (CMG) Press Releases
 
 Chipotle Mexican Grill, Inc. Common Stock (CMG) Press Releases
 
-|  |
-| --- |
-|  |
-|  |
-|  |
-|  |
-|  |
-|  |
-|  |
-|  |
-|  |
-|  |
+### CHIPOTLE INTRODUCES AI-POWERED PREP TECHNOLOGY AND NAMES FIRST VP OF AI
 
-_info_Data is currently not available
-Data is currently not availableData is currently not available
+CHIPOTLE INTRODUCES AI-POWERED PREP TECHNOLOGY AND NAMES FIRST VP OF AI
+
+Dec 14, 2026
+Dec 14, 2026•
+•
 
 ### CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL YEAR 2026 RESULTS ON FEBRUARY 2, 2027
 
 CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL YEAR 2026 RESULTS ON FEBRUARY 2, 2027
 
-3 hours ago
-3 hours ago•
+Dec 10, 2026
+Dec 10, 2026•
 •
 
 ### CHIPOTLE BRINGS BACK "BACK HOME BOGO" FOR THE BIGGEST REUNION NIGHT OF THE YEAR
@@ -198,25 +161,9 @@ Oct 13, 2026
 Oct 13, 2026•
 •
 
-### CHIPOTLE AND THE LONDON VEGETABLE ORCHESTRA RECORD ORIGINAL SONG AT LEGENDARY RECORDING STUDIO USING ONLY INSTRUMENTS MADE FROM VEGETABLES
-
-CHIPOTLE AND THE LONDON VEGETABLE ORCHESTRA RECORD ORIGINAL SONG AT LEGENDARY RECORDING STUDIO USING ONLY INSTRUMENTS MADE FROM VEGETABLES
-
-Oct 5, 2026
-Oct 5, 2026•
-•
-
 Rows per page:
 
-10
-15
-20
-25
-50
-100
-_arrow\_drop\_down_
-
-Showing 1-10 of 93
+Showing 1-10 of 94
 
 
 ### About Press Releases  About Press ReleasesAbout Press Releases
@@ -227,61 +174,10 @@ Nasdaq provides [press releases](https://www.nasdaq.com/market-activity/quotes/p
 
 #### If you see an issue with the data or information displayed on this page, please report using the Contact Us button below.
 
-Contact Us_arrow\_right\_alt_
+Contact Us
 
 ### Report An Issue
 
 If you see an issue with the data or information displayed on this page, please report using the Contact Us button below.
 
 [Contact Us](https://nd.nasdaq.com/CORLPCorrections-or-Updates.html)
-
-My Quotes
-_keyboard\_arrow\_up__keyboard\_arrow\_down_
-
-- [My Quotes](https://www.nasdaq.com/market-activity/stocks/cmg/press-releases#watchlist-tab-1)
-- [My European Quotes](https://www.nasdaq.com/market-activity/stocks/cmg/press-releases#watchlist-tab-4)
-- [Watchlist](https://www.nasdaq.com/market-activity/stocks/cmg/press-releases#watchlist-tab-2)
-
-\+ Add symbols now or see the quotes that matter to you, anywhere on Nasdaq.com. Start browsing [Stocks](https://www.nasdaq.com/market-activity/stocks), [Funds](https://www.nasdaq.com/market-activity/mutual-fund), [ETFs](https://www.nasdaq.com/market-activity/etf) and [more asset classes.](https://www.nasdaq.com/market-activity)
-
-1/2
-
-- [CMG\
-$39.35\
-\
-  -0.06-0.15%](https://www.nasdaq.com/market-activity/stocks/cmg)
-
-\+ Add instruments now or see the quotes that matter to you, anywhere on Nasdaq.com. Start browsing [Shares](https://www.nasdaq.com/european-market-activity/shares), [Indexes](https://www.nasdaq.com/european-market-activity/indexes), [ETP](https://www.nasdaq.com/european-market-activity/etp) and [more asset classes.](https://www.nasdaq.com/european-market-activity)
-
-1/1
-
-Your Watchlist is empty.
-\+ Add/Edit Symbols
-
-Create your Watchlist to save your favorite quotes on Nasdaq.com. [Log in](https://www.nasdaq.com/user/login) or [create a free account](https://www.nasdaq.com/user/register) to get started.
-
-1/1
-
-By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.
-[Cookie Policy](https://www.nasdaq.com/cookie-statement)
-
-Cookies SettingsAccept All Cookies
-
-Search Nasdaq.com
-
-|  |
-| --- |
-|  |
-|  |
-|  |
-|  |
-|  |
-|  |
-|  |
-|  |
-|  |
-
-_info_Data is currently not available
-Data is currently not availableData is currently not available
-
-Pinterest,Googlebot,Bingbot,Yandex
