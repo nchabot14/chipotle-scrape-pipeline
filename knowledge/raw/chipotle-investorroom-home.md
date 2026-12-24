@@ -1,8 +1,8 @@
 ---
 url: "https://ir.chipotle.com/"
 title: "Chipotle InvestorRoom - Home"
-description: "COMPARABLE RESTAURANT SALES INCREASE 2.1% AS CHIPOTLE DELIVERS A THIRD CONSECUTIVE QUARTER OF POSITIVE TRANSACTION GROWTH NEWPORT BEACH, Calif., Oct. 28, 2026 / ..."
-scraped_at: "2026-12-15T10:25:38Z"
+description: "Chipotle Mexican Grill (NYSE: CMG) will host a conference call on Tuesday, February 2, 2027, at 4:30 p.m. ET to discuss fourth quarter and full year 2026 ..."
+scraped_at: "2026-12-24T19:19:09Z"
 ---
 
 INVESTOR ROOM
@@ -39,9 +39,9 @@ COMPARABLE RESTAURANT SALES INCREASE 2.1% AS CHIPOTLE DELIVERS A THIRD CONSECUTI
 
 NYSECMG
 
-$37.20
+$37.04
 
--$2.82
+$0.23
 
 Currency in USD.
 
