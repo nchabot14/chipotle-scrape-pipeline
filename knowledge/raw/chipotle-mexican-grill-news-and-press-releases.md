@@ -2,7 +2,7 @@
 url: "https://www.prnewswire.com/news/chipotle-mexican-grill/"
 title: "Chipotle Mexican Grill News and Press Releases"
 description: "Chipotle Mexican Grill (NYSE: CMG) today announced the national rollout of its AI-powered Cook to Needs tool. Further advancing its digital strategy, ..."
-scraped_at: "2026-12-24T19:19:09Z"
+scraped_at: "2026-12-25T19:07:43Z"
 ---
 
 # News from Chipotle Mexican Grill  A wide array of domestic and global news stories; news topics include politics/government, business, technology, religion, sports/entertainment, science/nature, and health/lifestyle.

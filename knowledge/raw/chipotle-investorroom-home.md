@@ -1,8 +1,8 @@
 ---
 url: "https://ir.chipotle.com/"
 title: "Chipotle InvestorRoom - Home"
-description: "Chipotle Mexican Grill (NYSE: CMG) will host a conference call on Tuesday, February 2, 2027, at 4:30 p.m. ET to discuss fourth quarter and full year 2026 ..."
-scraped_at: "2026-12-24T19:19:09Z"
+description: "Chipotle · Home · Corporate Governance · Board of Directors · Board Committees · Management · News Releases · Presentations · SEC Filings · Stock Information."
+scraped_at: "2026-12-25T19:07:43Z"
 ---
 
 INVESTOR ROOM
