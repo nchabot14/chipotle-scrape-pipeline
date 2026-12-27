@@ -1,8 +1,8 @@
 ---
-url: "https://ir.chipotle.com/"
+url: "https://ir.chipotle.com/?_ga=1.34229218.274569997.1487585363"
 title: "Chipotle InvestorRoom - Home"
-description: "Chipotle · Home · Corporate Governance · Board of Directors · Board Committees · Management · News Releases · Presentations · SEC Filings · Stock Information."
-scraped_at: "2026-12-25T19:07:43Z"
+description: "Releases Presentations. Oct 28, 2026 CHIPOTLE ANNOUNCES THIRD QUARTER 2026. INCREASE 2.1% 4:30 p.m. latest Chipotle news directly"
+scraped_at: "2026-12-27T18:17:23Z"
 ---
 
 INVESTOR ROOM
@@ -39,9 +39,9 @@ COMPARABLE RESTAURANT SALES INCREASE 2.1% AS CHIPOTLE DELIVERS A THIRD CONSECUTI
 
 NYSECMG
 
-$37.04
+$37.17
 
-$0.23
+$0.13
 
 Currency in USD.
 
