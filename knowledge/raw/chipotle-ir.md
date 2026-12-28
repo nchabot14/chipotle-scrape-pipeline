@@ -2,7 +2,7 @@
 url: "https://ir.chipotle.com/"
 title: "Chipotle IR"
 description: "News Releases Presentations. CHIPOTLE INTRODUCES AI-POWERED PREP TECHNOLOGY. RESULTS ON FEBRUARY 2, CHIPOTLE ANNOUNCES THIRD QUARTER. Quote data delayed by at ..."
-scraped_at: "2026-12-27T18:17:23Z"
+scraped_at: "2026-12-28T23:06:38Z"
 ---
 
 INVESTOR ROOM
