@@ -2,7 +2,7 @@
 url: "https://ir.chipotle.com/Financial-Releases"
 title: "News Releases"
 description: "CHIPOTLE INTRODUCES AI-POWERED PREP TECHNOLOGY. ANNOUNCE FOURTH QUARTER AND FULL YEAR 2026 RESULTS ON FEBRUARY 2, 2027 Oct 28, 2026 CHIPOTLE ANNOUNCES THIRD ..."
-scraped_at: "2026-12-27T18:17:23Z"
+scraped_at: "2026-12-29T20:33:06Z"
 ---
 
 December 2026

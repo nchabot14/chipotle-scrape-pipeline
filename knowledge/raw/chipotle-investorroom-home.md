@@ -2,7 +2,7 @@
 url: "https://ir.chipotle.com/?_ga=1.34229218.274569997.1487585363"
 title: "Chipotle InvestorRoom - Home"
 description: "Releases Presentations. Oct 28, 2026 CHIPOTLE ANNOUNCES THIRD QUARTER 2026. INCREASE 2.1% 4:30 p.m. latest Chipotle news directly"
-scraped_at: "2026-12-27T18:17:23Z"
+scraped_at: "2026-12-29T20:33:06Z"
 ---
 
 INVESTOR ROOM
