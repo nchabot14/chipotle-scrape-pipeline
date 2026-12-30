@@ -1,8 +1,10 @@
 ---
-url: "https://ir.chipotle.com/?_ga=1.34229218.274569997.1487585363"
+url: "https://ir.chipotle.com"
 title: "Chipotle InvestorRoom - Home"
-description: "Releases Presentations. Oct 28, 2026 CHIPOTLE ANNOUNCES THIRD QUARTER 2026. INCREASE 2.1% 4:30 p.m. latest Chipotle news directly"
-scraped_at: "2026-12-29T20:33:06Z"
+description: "INVESTOR ROOM NYSECMG Events Chipotle Mexican Grill Third Quarter 2026 Results Wednesday, October 28, 2026 at 4:30 p.m. (EDT) Sign up to receive the latest Chipotle news directly to your inbox....
+
+Click here to visit the Chipotle newsroom"
+scraped_at: "2026-12-30T19:58:53Z"
 ---
 
 INVESTOR ROOM
@@ -39,9 +41,9 @@ COMPARABLE RESTAURANT SALES INCREASE 2.1% AS CHIPOTLE DELIVERS A THIRD CONSECUTI
 
 NYSECMG
 
-$37.17
+$37.54
 
-$0.13
+$0.28
 
 Currency in USD.
 
