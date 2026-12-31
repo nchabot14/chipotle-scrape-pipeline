@@ -18,7 +18,7 @@ With nearly 140,000 employees passionate about providing a great guest experienc
 For more information or to place an order online, visit CHIPOTLE.COM CHIPOTLE.COM. SOURCE Chipotle Mexican Grill, Inc. For further information: PR CONTACT: Erin Wolford, (949) 524-4035...
 
 com; IR CONTACT: Christian D'Souza, (949) 524-4075, Christian.DSouza@chipotle.com"
-scraped_at: "2026-12-30T19:58:53Z"
+scraped_at: "2026-12-31T20:19:32Z"
 ---
 
 ## Chipotle InvestorRoom
