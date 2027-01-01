@@ -38,7 +38,7 @@ The following tables provide a reconciliation of non- GAAP financial measures pr
 (3) Adjustments related to the tax effect of non-GAAP adjustments, which were determined based on the nature of the underlying non-GAAP adjustments and their relevant jurisdictional tax rates....
 
 8 % HTTPS://IR.CHIPOTLE.COM/2026-10-28-CHIPOTLE-ANNOUNCES-THIRD-QUARTER-2026-RESULTS HTTPS://IR.CHIPOTLE.COM/2026-10-28-CHIPOTLE-ANNOUNCES-THIRD-QUARTER-2026-RESULTS (1) Adjustments related to the..."
-scraped_at: "2026-12-31T20:19:32Z"
+scraped_at: "2027-01-01T20:37:10Z"
 ---
 
 # CHIPOTLE ANNOUNCES THIRD QUARTER 2026 RESULTS
